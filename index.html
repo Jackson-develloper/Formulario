@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Formulário de Feedback do MVP</title>
+  <link rel="stylesheet" href="./style/styles.css" />
+  <script></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Feedback sobre o Lixo eletronico</h1>
+
+    <p><strong>Descrição do MVP:</strong></p>
+    <p>Lixo eletrónico, ou e-lixo, é o termo usado para equipamentos elétricos e eletrónicos descartados, incluindo computadores, telemóveis, eletrodomésticos e baterias que não são mais úteis. Estes resíduos contêm substâncias perigosas, como metais pesados, que podem poluir o solo e a água se descartados incorretamente</p>
+
+    <form action="https://formsubmit.co/jackson1000ferreira@gmail.com" method="POST">
+      <form>
+        <label>Onde voçê faz o descarte do seu lixo eletronico?</label>
+        <input type="radio" id="rsp"  name="aspecto" value="Funcionalidade" required> Lixo Comum<br>
+        <input type="radio" name="aspecto" value="Design"> Na rua<br>
+        <input type="radio"  id="rsp"   name="aspecto" value="Facilidade de uso"> Coleta de eletrônico<br>
+        <input type="radio"  id="rsp"  name="aspecto" value="Outro"> Outro:<br>
+        <input type="text" id="rsp"   name="aspectoOutro" placeholder="Especifique aqui">
+
+        <label>Qual o eletronico que voçê mais descarta?</label>
+        <input type="radio" id="rsp"  name="aspecto" value="Funcionalidade" required> Pilhas<br>
+        <input type="radio" name="aspecto" value="Design"> Eletrodomesticos<br>
+        <input type="radio"  id="rsp"   name="aspecto" value="Facilidade de uso"> Baterias<br>
+        <input type="radio"  id="rsp"  name="aspecto" value="Outro"> Outro:<br>
+        <input type="text" id="rsp"   name="aspectoOutro" placeholder="Especifique aqui">
+
+  
+        <label>De 1 a 5, o quanto você acha que o descarte certo ajuda no meio ambiente?</label>
+        <input type="radio" id="rsp"   name="utilidade" value="1" required> 1
+        <input type="radio" id="rsp"   name="utilidade" value="2"> 2
+        <input type="radio" id="rsp"  name="utilidade" value="3"> 3
+        <input type="radio"  id="rsp" name="utilidade" value="4"> 4
+        <input type="radio" id="rsp"  name="utilidade" value="4"> 4
+        <input type="radio" id="rsp" name="utilidade" value="5"> 5
+
+        <label>Por que o descarte feito da maneira correta é tão importante?</label>
+        <textarea name="melhorias" rows="4" placeholder="Escreva aqui..." required></textarea>
+  
+  
+        <label>Voçê acha que é possivel o lixo eletronico ser reciclado?</label>
+        <textarea name="melhorias" rows="4" placeholder="Escreva aqui..." required></textarea>
+  
+        <button type="submit" id="btn">Enviar</button>
+      </form>
+
+ </form>
+
+  </div>
+</body>
+</html>
